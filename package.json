@@ -1,0 +1,15 @@
+{
+  "name": "atomsh-chrome-theme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "sharp": "^0.34.0",
+    "typescript": "^5.9.0"
+  }
+}
