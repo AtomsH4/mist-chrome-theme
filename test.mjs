@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
 
 const root = fileURLToPath(new URL('./', import.meta.url));
-const profile = await mkdtemp(join(tmpdir(), 'atomsh-chrome-'));
+const profile = await mkdtemp(join(tmpdir(), 'mist-chrome-'));
 let context;
 try {
   context = await chromium.launchPersistentContext(profile, {
@@ -21,7 +21,8 @@ try {
   assert.ok(theme.id && tab.id);
   const page = await context.newPage();
   await page.goto(`chrome-extension://${tab.id}/index.html`);
-  await page.locator('.signature').evaluate(image => image.decode());
+  assert.equal(await page.locator('.signature').count(), 0);
+  await page.locator('.shortcut-icon').evaluate(image => image.decode());
   assert.equal(await page.getByRole('searchbox').count(), 1);
   assert.equal(await page.getByRole('navigation', { name: '常用链接' }).getByRole('link').count(), 1);
   assert.equal(await page.locator('form').getAttribute('action'), 'https://www.google.com/search');
