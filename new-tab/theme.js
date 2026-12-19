@@ -1,7 +1,7 @@
 (() => {
   const system = matchMedia('(prefers-color-scheme: dark)');
   let choice;
-  try { choice = localStorage.getItem('atomsh-theme'); } catch {}
+  try { choice = localStorage.getItem('mist-theme'); } catch {}
   const apply = () => {
     const dark = choice === 'dark' || (choice !== 'light' && system.matches);
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
@@ -17,7 +17,7 @@
     apply();
     document.querySelector('.theme-toggle').addEventListener('click', () => {
       choice = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-      try { localStorage.setItem('atomsh-theme', choice); } catch {}
+      try { localStorage.setItem('mist-theme', choice); } catch {}
       apply();
     });
   });

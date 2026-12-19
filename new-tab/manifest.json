@@ -1,8 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "AtomsH New Tab",
-  "description": "A quiet new tab inspired by the AtomsH homepage.",
+  "name": "Mist New Tab",
+  "description": "A quiet new tab with a glass search box and a GitHub shortcut.",
   "version": "1.0.0",
-  "chrome_url_overrides": { "newtab": "index.html" },
-  "icons": { "16": "icon-16.png", "48": "icon-48.png", "128": "icon-128.png" }
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  }
 }
