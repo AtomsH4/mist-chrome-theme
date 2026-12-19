@@ -1,27 +1,85 @@
 {
   "manifest_version": 3,
-  "name": "AtomsH · Mist",
-  "description": "Soft cyan and lavender browser colors inspired by AtomsH.",
+  "name": "Mist · Light",
+  "description": "Soft cyan and lavender Chrome colors.",
   "version": "1.0.0",
   "theme": {
     "colors": {
-      "frame": [230, 238, 252],
-      "frame_inactive": [238, 245, 254],
-      "toolbar": [245, 247, 252],
-      "toolbar": [245, 247, 252],
-      "tab_text": [55, 51, 95],
-      "tab_background_text": [91, 94, 124],
-      "bookmark_text": [55, 51, 95],
-      "toolbar_text": [41, 43, 70],
-      "toolbar_button_icon": [68, 64, 112],
-      "button_background": [207, 209, 236],
-      "omnibox_background": [235, 237, 248],
-      "omnibox_text": [41, 43, 70],
-      "ntp_background": [248, 249, 253],
-      "ntp_text": [55, 51, 95],
-      "ntp_link": [92, 85, 220]
+      "frame": [
+        230,
+        238,
+        252
+      ],
+      "frame_inactive": [
+        238,
+        245,
+        254
+      ],
+      "toolbar": [
+        245,
+        247,
+        252
+      ],
+      "tab_text": [
+        55,
+        51,
+        95
+      ],
+      "tab_background_text": [
+        91,
+        94,
+        124
+      ],
+      "bookmark_text": [
+        55,
+        51,
+        95
+      ],
+      "toolbar_text": [
+        41,
+        43,
+        70
+      ],
+      "toolbar_button_icon": [
+        68,
+        64,
+        112
+      ],
+      "button_background": [
+        207,
+        209,
+        236
+      ],
+      "omnibox_background": [
+        235,
+        237,
+        248
+      ],
+      "omnibox_text": [
+        41,
+        43,
+        70
+      ],
+      "ntp_background": [
+        248,
+        249,
+        253
+      ],
+      "ntp_text": [
+        55,
+        51,
+        95
+      ],
+      "ntp_link": [
+        92,
+        85,
+        220
+      ]
     },
-    "images": { "theme_frame": "frame.png", "theme_ntp_background": "mist.png" },
+    "images": {
+      "theme_frame": "frame.png",
+      "theme_ntp_background": "mist.png"
+    },
     "properties": {
       "ntp_background_alignment": "center center",
       "ntp_background_repeat": "no-repeat"
