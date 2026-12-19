@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "AtomsH · Midnight",
+  "description": "A deep blue and lavender Chrome theme inspired by AtomsH.",
+  "version": "1.0.0",
+  "theme": {
+    "colors": {
+      "frame": [53, 66, 88],
+      "frame_inactive": [49, 61, 82],
+      "toolbar": [34, 40, 59],
+      "tab_text": [238, 236, 255],
+      "tab_background_text": [183, 190, 218],
+      "bookmark_text": [211, 214, 234],
+      "toolbar_text": [235, 235, 250],
+      "toolbar_button_icon": [186, 190, 226],
+      "button_background": [67, 67, 98],
+      "omnibox_background": [47, 53, 77],
+      "omnibox_text": [239, 238, 252],
+      "ntp_background": [34, 40, 58],
+      "ntp_text": [238, 236, 255],
+      "ntp_link": [172, 162, 255]
+    },
+    "images": { "theme_frame": "frame.png", "theme_ntp_background": "mist.png" },
+    "properties": {
+      "ntp_background_alignment": "center center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}
