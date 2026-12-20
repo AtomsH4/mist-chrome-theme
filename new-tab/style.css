@@ -113,22 +113,6 @@ button {
 }
 button:hover { background: rgb(155 135 255 / 15%); }
 button:focus-visible { outline: 2px solid #8179df; }
-.theme-toggle {
-  position: fixed;
-  top: 1.25rem;
-  right: 1.5rem;
-  display: grid;
-  place-items: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  box-shadow: 0 3px 12px rgb(76 78 128 / 7%);
-}
-.theme-toggle svg { width: 1.15rem; height: 1.15rem; }
-.theme-toggle .sun { display: none; }
-:root[data-theme="dark"] .theme-toggle .sun { display: block; }
-:root[data-theme="dark"] .theme-toggle .moon { display: none; }
 :root[data-theme="dark"] {
     color-scheme: dark;
     --page: #252b3d;
