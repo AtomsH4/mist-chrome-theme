@@ -32,8 +32,9 @@ try {
   await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark');
   const dark = await page.locator('body').evaluate(element => getComputedStyle(element).backgroundColor);
   assert.notEqual(light, dark, 'System color scheme should change the background');
-  await page.getByRole('button', { name: '切换至浅色模式' }).click();
-  assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+  assert.equal(await page.locator('.theme-toggle').count(), 0);
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.waitForFunction(() => document.documentElement.dataset.theme === 'light');
   await page.reload();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
   const midnight = await session.send('Extensions.loadUnpacked', { path: join(root, 'browser-dark') });
